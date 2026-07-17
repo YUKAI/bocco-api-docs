@@ -18,9 +18,7 @@ BOCCO emo用のAPIにつきましては、こちらで公開しております�
 
 ## BOCCO API の申し込み
 
-お申し込み後5営業日以内に、APIキーなどを個別にご連絡差し上げます。
-
-<a class='btn btn-primary' href='https://docs.google.com/forms/d/e/1FAIpQLSd5OvrkDXLrX8SIDn84MPco2xtxn1u4sIN4daR2Ppf5fcE0eA/viewform' target='_blank'>BOCCO API に申し込む</a>
+**2026年7月17日をもちましてBOCCO APIの新規受付を終了させていただきました。多数のご応募をいただき、誠にありがとうございました。**
 
 
 ## ライブラリ
